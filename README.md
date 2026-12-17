@@ -1,6 +1,6 @@
 # Imran Hassen
 
-**Full-stack engineer and creative developer, London.** Founder of Manage Drivers Limited.
+**Full-stack engineer and creative developer, London.** Founder of Manage Drivers Limited, which builds ManageDrivers and runs the rotatedev studio.
 
 I take products from a blank page to production: the data model, the API, the apps, and the interface details people remember. I work as the lead of a team of coding agents (Claude Code), so one engineer ships at the pace of a small team, with the tests to back it.
 
@@ -12,13 +12,15 @@ I take products from a blank page to production: the data model, the API, the ap
 
 ### ManageDrivers
 
-<a href="https://managedrivers.com"><img src="assets/managedrivers-map.webp" width="100%" alt="The ManageDrivers home page: cars move along amber routes on a dark map of London while a journey ticket counts down the minutes to arrival."></a>
+<a href="https://managedrivers.com"><img src="assets/managedrivers-journey.webp" width="100%" alt="One journey from booking to arrival: the office console assigns a driver, the driver's phone starts the job, and the passenger's phone shows the car on a live map until it arrives."></a>
 
 A fleet platform for organisations that run their own drivers. One product, three surfaces:
 
 - **Office console** in Next.js.
 - **Driver app** in Expo / React Native, with an offline queue.
 - **Passenger link** that needs no install: a live map built for older and blind or partially sighted patients, tested to WCAG 2.2 AA.
+
+<a href="https://managedrivers.com"><img src="assets/managedrivers-passenger.webp" width="100%" alt="The passenger tracking page on a phone: the car drives down Park Lane on a live map while the minutes away count down, then the page shows where the driver is waiting and the number plate."></a>
 
 Behind them, a Hono API on Cloudflare Workers and Supabase Postgres with row-level security. 3,440 checks run in CI. English and Arabic throughout.
 
@@ -28,7 +30,7 @@ Behind them, a Hono API on Cloudflare Workers and Supabase Postgres with row-lev
 
 ### Sunnah Store, 3D redesign
 
-<a href="https://sunnahstore-redesign.pages.dev"><img src="assets/sunnah-store-box.webp" width="100%" alt="The Sunnah Store home page: a teal gift box slides open in 3D and a miswak stick lifts out beneath the headline The Daily Sunnah."></a>
+<a href="https://sunnahstore-redesign.pages.dev"><img src="assets/sunnah-store-story.webp" width="100%" alt="The Sunnah Store scroll story: a teal gift box opens in 3D, the miswak lifts out and travels down the page through the trim and soak steps, then the box flips into the footer."></a>
 
 Self-initiated, and the shop's owner loved it. The gift box opens in real-time WebGL and the miswak travels through a five-part scroll story.
 
@@ -46,7 +48,7 @@ Self-initiated, and the shop's owner loved it. The gift box opens in real-time W
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/rotatedev-dial-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="assets/rotatedev-dial-light.webp">
-    <img src="assets/rotatedev-dial-dark.webp" width="100%" alt="The rotatedev.com home page: a 3D clock dial showing London time leans towards the pointer as an orange bead circles its bezel.">
+    <img src="assets/rotatedev-dial-dark.webp" width="100%" alt="The rotatedev.com 3D clock dial: the bezel turns as the page scrolls and the dial leans towards the pointer.">
   </picture>
 </a>
 
@@ -64,4 +66,4 @@ TypeScript · Next.js · Expo / React Native · Hono · Cloudflare Workers · Su
 
 [imranhassen134@gmail.com](mailto:imranhassen134@gmail.com)
 
-<sub>Clips are captured from the live builds. The map shows demo data at twice real speed; the dial is a time-lapse, one minute in five seconds.</sub>
+<sub>Clips are captured frame by frame from the real builds. ManageDrivers shows demo data; the passenger clip is sped up, a few minutes of driving in a few seconds.</sub>
