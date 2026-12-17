@@ -12,15 +12,13 @@ I take products from a blank page to production: the data model, the API, the ap
 
 ### ManageDrivers
 
-<a href="https://managedrivers.com"><img src="assets/managedrivers-journey.webp" width="100%" alt="One journey from booking to arrival: the office console assigns a driver, the driver's phone starts the job, and the passenger's phone shows the car on a live map until it arrives."></a>
+<a href="https://managedrivers.com"><img src="assets/managedrivers-passenger.webp" width="100%" alt="The passenger tracking page on a phone: the car drives down Park Lane on a live map while the minutes away count down, then the page shows where the driver is waiting and the number plate."></a>
 
 A fleet platform for organisations that run their own drivers. One product, three surfaces:
 
 - **Office console** in Next.js.
 - **Driver app** in Expo / React Native, with an offline queue.
 - **Passenger link** that needs no install: a live map built for older and blind or partially sighted patients, tested to WCAG 2.2 AA.
-
-<a href="https://managedrivers.com"><img src="assets/managedrivers-passenger.webp" width="100%" alt="The passenger tracking page on a phone: the car drives down Park Lane on a live map while the minutes away count down, then the page shows where the driver is waiting and the number plate."></a>
 
 Behind them, a Hono API on Cloudflare Workers and Supabase Postgres with row-level security. 3,440 checks run in CI. English and Arabic throughout.
 
