@@ -26,6 +26,14 @@ Behind them, a Hono API on Cloudflare Workers and Supabase Postgres with row-lev
 
 <br>
 
+### MarketMaker
+
+A crypto market-making system for Kraken, in Python. A rate-limited scanner sorts about 200 pairs by how their market is behaving (Hurst exponent, order-flow imbalance, entropy). One asyncio worker per chosen pair places post-only orders, under a shared drawdown kill-switch. Run live in January 2026: 158 fills, 72 exchange and network errors caught and retried without a worker stopping, and the bots stopped quoting on their own when the scanner's data feed went stale. Only trades assets that pass a Shariah-compliance screen.
+
+[Code and README](https://github.com/gitrotatedev/MarketMaker)
+
+<br>
+
 ### Sunnah Store, 3D redesign
 
 <a href="https://sunnahstore-redesign.pages.dev"><img src="assets/sunnah-store-story.webp" width="100%" alt="The Sunnah Store scroll story: a teal gift box opens in 3D, the miswak lifts out and travels down the page through the trim and soak steps, then the box flips into the footer."></a>
@@ -58,7 +66,7 @@ My studio site. The hero is a live Three.js clock dial that keeps London time, a
 
 ## Stack
 
-TypeScript · Next.js · Expo / React Native · Hono · Cloudflare Workers · Supabase Postgres (row-level security) · Three.js / WebGL · Claude Code
+TypeScript · Next.js · Expo / React Native · Hono · Cloudflare Workers · Supabase Postgres (row-level security) · Three.js / WebGL · Python (asyncio, ccxt, pandas) · Claude Code
 
 ## Contact
 
