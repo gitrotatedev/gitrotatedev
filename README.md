@@ -28,7 +28,7 @@ Behind them, a Hono API on Cloudflare Workers and Supabase Postgres with row-lev
 
 ### MarketMaker
 
-A crypto market-making system for Kraken, in Python. A rate-limited scanner sorts about 200 pairs by how their market is behaving (Hurst exponent, order-flow imbalance, entropy). One asyncio worker per chosen pair places post-only orders, under a shared drawdown kill-switch. Run live in January 2026: 158 fills, 72 exchange and network errors caught and retried without a worker stopping, and the bots stopped quoting on their own when the scanner's data feed went stale. Only trades assets that pass a Shariah-compliance screen.
+A crypto market-making system for Kraken, in Python. A rate-limited scanner sorts about 200 pairs by how their market is behaving (Hurst exponent, order-flow imbalance, entropy). One asyncio worker per chosen pair places post-only orders, under a shared drawdown kill-switch. Run live in January 2026: 158 fills, 72 exchange and network errors caught and retried without a worker stopping, and the bots stopped quoting on their own when the scanner's data feed went stale. It only trades assets that pass an eligibility screen against a third-party rating list.
 
 [Code and README](https://github.com/gitrotatedev/MarketMaker)
 
